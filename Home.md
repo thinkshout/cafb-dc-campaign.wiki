@@ -49,17 +49,33 @@ Save this, then run:
 
 Download db and files from [production](https://dashboard.pantheon.io/sites/308a884d-477e-45e0-b3aa-1f5cc90eb30a#live/backups/backup-log)
 
-Install the db by opening Sequel Pro, creating a `dc-campaign` db,  
-importing the live db, then truncating all of the cache_* tables. 
+Install the db by opening Sequel Pro, creating a `dc-campaign` db, importing the live db, then truncating all of the cache_* tables. 
 
-Install the files by unzipping the file download and copying them  
-to `~/Sites/dc-campaign/sites/default/files`, then run:  
+You will then need to edit `/sites/default/settings.php`, changing line 215 from `$databases = array();` to: 
+
+	$databases = array (
+	  'default' =>
+	  array (
+	    'default' =>
+	    array (
+	      'database' => 'dc-campaign',
+	      'username' => 'root',
+	      'password' => 'root',
+	      'host' => 'localhost',
+	      'port' => '',
+	      'driver' => 'mysql',
+	      'prefix' => '',
+	    ),
+	  ),
+	);
+
+Install the files by unzipping the file download and copying them to `~/Sites/dc-campaign/sites/default/files`, then run:  
 
     chmod -R 777 ~/Sites/dc-campaign/sites/default/files
 
 You will then have to run `/updates.php` to get the latest module updates:
 
-    drush updb
+    cd ~/Sites/dc-campaign/;drush updb
     
 Log in: drush uli
 
