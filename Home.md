@@ -84,14 +84,29 @@ at http://dc-campaign.dev/admin/config/development/performance
 
 Go to `admin/commerce/config/payment-methods` and enable the "iATS Payments: Credit card payment" processor if needed, then edit the Action in this rule and set the Agent Code/Password both to "TEST88".
 
+## Git Setup
+
+The installed site will not have a Git repo associated with it, so you will have to add the project repo, then move the appropriate files:
+
+	cd ~/Sites/dc-campaign/sites/all/
+	git clone git@github.com:thinkshout/cafb-dc-campaign.git
+	mv cafb-dc-campaign/.git .
+	mv cafb-dc-campaign/.gitignore .
+	mv cafb-dc-campaign/settings .
+	mv cafb-dc-campaign/README.md .
+	mv cafb-dc-campaign/composer.* .
+	mv cafb-dc-campaign/drupal-org* .
+	rm -rf cafb-dc-campaign
+
+All work will then take place from `~/Sites/dc-campaign/sites/all/`
 
 ## Front-end Setup  
 Theme directory is at:  
-`~/Sites/dc-campaign/profiles/redhen_raiser/themes/custom/raiser/`
+`~/Sites/dc-campaign/sites/all/themes/custom/raiser/`
 
 To get Sass running, `cd` to that directory and run `bundle`  
 Thereafter, you only need to run this command:  
-`cd ~/Sites/dc-campaign/profiles/redhen_raiser/themes/custom/raiser/;rake serve;`
+`cd ~/Sites/dc-campaign/sites/all/themes/custom/raiser/;rake serve;`
 
 ## Site structure notes
 
