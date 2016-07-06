@@ -19,7 +19,7 @@ redhen_raiser distro (Drupal 7). Maintenance client.
 
 * [Dev](https://dev-dc-campaign.pantheonsite.io/)
 * [Test](https://test-dc-campaign.pantheonsite.io/)
-* https://www.capitalareafoodbank.org/
+* https://give.capitalareafoodbank.org/
 
 ## Issue Tracking
 
