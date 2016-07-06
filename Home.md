@@ -40,22 +40,22 @@ Clone into `projects` folder, install to `~/Sites/`:
 
 At this point, you need to edit `settings/config.sh`. Change line 4 to be:
     
-    PROJECT=cafb-dc-campaign
+    PROJECT=dc-campaign
 
 Save this, then run:
 
     composer update
-    ./scripts/build.sh ~/Sites/cafb-dc-campaign
+    ./scripts/build.sh ~/Sites/dc-campaign
 
 Download db and files from [production](https://dashboard.pantheon.io/sites/308a884d-477e-45e0-b3aa-1f5cc90eb30a#live/backups/backup-log)
 
-Install the db by opening Sequel Pro, creating a `cafb-dc-campaign` db,  
+Install the db by opening Sequel Pro, creating a `dc-campaign` db,  
 importing the live db, then truncating all of the cache_* tables. 
 
 Install the files by unzipping the file download and copying them  
-to `~/Sites/cafb-dc-campaign/sites/default/files`, then run:  
+to `~/Sites/dc-campaign/sites/default/files`, then run:  
 
-    chmod -R 777 ~/Sites/cafb-dc-campaign/sites/default/files
+    chmod -R 777 ~/Sites/dc-campaign/sites/default/files
 
 You will then have to run `/updates.php` to get the latest module updates:
 
@@ -64,14 +64,22 @@ You will then have to run `/updates.php` to get the latest module updates:
 Log in: drush uli
 
 Disable cache and JS/CSS file aggregation   
-at http://cafb-dc-campaign.dev/admin/config/development/performance
+at http://dc-campaign.dev/admin/config/development/performance
+
+Go to `admin/commerce/config/payment-methods` and enable the "iATS Payments: Credit card payment" processor, then edit the Action in this rule and set the Agent Code/Password both to "TEST88".
+
 
 ## Front-end Setup  
 Theme directory is at:  
-`~/Sites/cafb-dc-campaign/profiles/redhen_raiser/themes/custom/raiser/`
+`~/Sites/dc-campaign/profiles/redhen_raiser/themes/custom/raiser/`
 
 To get Sass running, `cd` to that directory and run `bundle`  
 Thereafter, you only need to run this command:  
-`cd ~/Sites/cafb-dc-campaign/profiles/redhen_raiser/themes/custom/raiser/;rake serve;`
+`cd ~/Sites/dc-campaign/profiles/redhen_raiser/themes/custom/raiser/;rake serve;`
 
+## Site structure notes
 
+Manage and create Campaigns: `admin/content/redhen_campaign`  
+Manage Campaign Pages/Fundraisers: `admin/content/redhen_campaign_page`  
+Create Campaign types: `admin/structure/redhen/campaign_types`  
+Create Campaign page types: `admin/structure/redhen/page_types`
