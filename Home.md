@@ -28,7 +28,7 @@ redhen_raiser distro (Drupal 7). Maintenance client.
 ## Deploying Code  
 Note: it is a good practice to run backups before deploying.
 
-    `cd ~/projects/PROJECTAME;git pull;./scripts/deploy.sh`  
+    `cd ~/projects/cafb-dc-campaign;git pull;./scripts/deploy.sh`  
 
 ## Installation Notes
 
