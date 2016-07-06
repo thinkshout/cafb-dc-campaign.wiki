@@ -36,13 +36,6 @@ Clone into `projects` folder, install to `~/Sites/`:
     cd ~/projects
     git clone git@github.com:thinkshout/cafb-dc-campaign.git
     cd cafb-dc-campaign
-
-At this point, you need to edit `settings/config.sh`. Change line 4 to be:
-    
-    PROJECT=dc-campaign
-
-Save this, then run:
-
     composer update
     ./scripts/build.sh ~/Sites/dc-campaign
 
@@ -84,20 +77,10 @@ at http://dc-campaign.dev/admin/config/development/performance
 Go to `admin/commerce/config/payment-methods` and enable the "iATS Payments: Credit card payment" processor if needed, then edit the Action in this rule and set the Agent Code/Password both to "TEST88".
 
 ## Git Setup
+Work takes place from `~/Sites/dc-campaign/sites/all/`
 
-The installed site will not have a Git repo associated with it, so you will have to add the project repo, then move the appropriate files:
-
-	cd ~/Sites/dc-campaign/sites/all/
-	git clone git@github.com:thinkshout/cafb-dc-campaign.git
-	mv cafb-dc-campaign/.git .
-	mv cafb-dc-campaign/.gitignore .
-	mv cafb-dc-campaign/settings .
-	mv cafb-dc-campaign/README.md .
-	mv cafb-dc-campaign/composer.* .
-	mv cafb-dc-campaign/drupal-org* .
-	rm -rf cafb-dc-campaign
-
-All work will then take place from `~/Sites/dc-campaign/sites/all/`
+Work that belongs in the Redhen Raiser distribution takes place in `~/Sites/dc-campaign/profiles/redhen_raiser/`
+Note that git will show changes that were made by any patches being applied to Redhen Raiser by the DC Campaign build.
 
 ## Front-end Setup  
 Theme directory is at:  
