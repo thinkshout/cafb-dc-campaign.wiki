@@ -82,7 +82,7 @@ Log in: drush uli
 Disable cache and JS/CSS file aggregation   
 at http://dc-campaign.dev/admin/config/development/performance
 
-Go to `admin/commerce/config/payment-methods` and enable the "iATS Payments: Credit card payment" processor, then edit the Action in this rule and set the Agent Code/Password both to "TEST88".
+Go to `admin/commerce/config/payment-methods` and enable the "iATS Payments: Credit card payment" processor if needed, then edit the Action in this rule and set the Agent Code/Password both to "TEST88".
 
 
 ## Front-end Setup  
