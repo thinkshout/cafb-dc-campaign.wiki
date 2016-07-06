@@ -11,9 +11,8 @@ redhen_raiser distro (Drupal 7). Maintenance client.
 
 * Gabe (Team Lead)
 * David, Lev (Backend)
-* Eric (Frontend)
+* Eric (Frontend, Design)
 * Alex M (PM)
-* Josh (Design/UX)
 
 ## Hosting
 
