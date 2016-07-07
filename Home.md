@@ -76,6 +76,8 @@ at http://dc-campaign.dev/admin/config/development/performance
 
 Go to `admin/commerce/config/payment-methods` and enable the "iATS Payments: Credit card payment" processor if needed, then edit the Action in this rule and set the Agent Code/Password both to "TEST88".
 
+You can then visit your Campaign, click the "Manage Donations" tab, then click "Settings". Make sure donations are enabled. This will enable you to process test payments using the CC# 4222222222222220 (the other values (date, etc) don't matter).
+
 ## Git Setup
 Work takes place from `~/Sites/dc-campaign/sites/all/`
 
