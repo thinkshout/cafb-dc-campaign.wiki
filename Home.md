@@ -84,6 +84,8 @@ Work takes place from `~/Sites/dc-campaign/sites/all/`
 Work that belongs in the Redhen Raiser distribution takes place in `~/Sites/dc-campaign/profiles/redhen_raiser/`
 Note that git will show changes that were made by any patches being applied to Redhen Raiser by the DC Campaign build.
 
+With a distro, a custom site, and several modules we maintain in play, deciding where and how to deploy code is tricky. The [patch workflow](https://github.com/thinkshout/cafb-dc-campaign/wiki/Patch-workflow) allows you to modify the code for this project without changing it for every project (though it could be added later).
+
 ## Front-end Setup  
 Theme directory is at:  
 `~/Sites/dc-campaign/sites/all/themes/custom/raiser/`
