@@ -88,11 +88,11 @@ With a distro, a custom site, and several modules we maintain in play, deciding 
 
 ## Front-end Setup  
 Theme directory is at:  
-`~/Sites/dc-campaign/sites/all/themes/custom/raiser/`
+`~/Sites/dc-campaign/sites/all/themes/custom/cafb_dc/`
 
 To get Sass running, `cd` to that directory and run `bundle`  
 Thereafter, you only need to run this command:  
-`cd ~/Sites/dc-campaign/sites/all/themes/custom/raiser/;rake serve;`
+`cd ~/Sites/dc-campaign/sites/all/themes/custom/cafb_dc/;rake serve;`
 
 ## Site structure notes
 
