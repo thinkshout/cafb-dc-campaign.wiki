@@ -43,6 +43,21 @@ Download db and files from [production](https://dashboard.pantheon.io/sites/308a
 
 Install the db by opening Sequel Pro, creating a `dc-campaign` db, importing the live db, then truncating all of the cache_* tables. 
 
+```
+TRUNCATE TABLE cache;
+TRUNCATE TABLE cache_block;
+TRUNCATE TABLE cache_bootstrap;
+TRUNCATE TABLE cache_field;
+TRUNCATE TABLE cache_filter;
+TRUNCATE TABLE cache_form;
+TRUNCATE TABLE cache_image;
+TRUNCATE TABLE cache_menu;
+TRUNCATE TABLE cache_page;
+TRUNCATE TABLE cache_path;
+TRUNCATE TABLE cache_token;
+TRUNCATE TABLE cache_update;
+```
+
 You will then need to edit `/sites/default/settings.php`, changing line 215 from `$databases = array();` to: 
 
 	$databases = array (
