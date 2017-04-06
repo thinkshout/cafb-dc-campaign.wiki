@@ -29,6 +29,18 @@ Note: it is a good practice to run backups before deploying.
 
     cd ~/projects/cafb-dc-campaign;git pull;./scripts/deploy.sh
 
+Note that blanket features reverting is NOT a good idea: Redhen Raiser features are meant to live in overridden states. Review each feature for each deploy to see which parts of which Raiser features should be reverted.
+
+Review and not which of these should be reverted and make a deployment list. Example:
+
+1. drush rr
+1. drush updb
+1. drush cc all
+1. revert redhen_raiser_defaults 
+1. revert redhen_raiser_campaigns -- ONLY info, field_group, field_instance 
+1. revert dc_campaign_core_permissions 
+1. revert dc_campaign_social_login
+
 ## Installation Notes
 
 Clone into `projects` folder, install to `~/Sites/`:
